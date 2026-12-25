@@ -99,6 +99,8 @@ h2 { font-family: var(--display); font-weight: 600; font-size: clamp(38px, 4.6vw
 .legal-page > p:not(.eyebrow):not(.legal-date) { color: var(--body); line-height: 1.75; margin-bottom: 16px; }
 .legal-page > p a { color: var(--red); text-decoration: underline; overflow-wrap: anywhere; }
 .legal-page .button { margin-top: 12px; }
+.legal-page code { font-family: var(--mono); font-size: .9em; }
+.site-header nav { flex-wrap: wrap; justify-content: flex-end; gap: 12px 28px; }
 body > footer.wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 28px; padding-block: 24px; border-top: 1px solid #b9c0c4; font-size: 14px; color: var(--muted); }
 body > footer.wrap nav { gap: 24px; font-size: 14px; flex-wrap: wrap; }
 
@@ -127,7 +129,8 @@ body > footer.wrap nav { gap: 24px; font-size: 14px; flex-wrap: wrap; }
   .products { padding-block: 64px; }
 }
 @media (max-width: 720px) {
-  .site-header nav { display: none; }
+  .site-header:has(.button) nav { display: none; }
+  .site-header { flex-wrap: wrap; }
   .site-header { padding-block: 18px; }
   .site-header .button { padding: 10px 12px; font-size: 14px; white-space: nowrap; }
   .brand { font-size: 26px; }
